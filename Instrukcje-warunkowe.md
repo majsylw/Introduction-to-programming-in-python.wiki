@@ -76,6 +76,6 @@ if wiek >= 18:
 elif wiek >= 14:
     print("Ta osoba może wyrobi prawo jazdy kategorii AM.")
 else:
-    print("Owa osoba nie może pić alkoholu ani wyrobić prawojazdy kategorii AM")
+    print("Owa osoba nie może pić alkoholu ani wyrobić prawa jazdy kategorii AM")
 ## Ta osoba może wyrobi prawo jazdy kategorii AM.
 ```
