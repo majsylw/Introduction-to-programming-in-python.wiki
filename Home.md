@@ -4,7 +4,7 @@
 * [Zaczynamy - pierwszy program](#getting-started)
 * [Komentarze - funkcja print()](#print)
 * [Typy danych - zmienne i łańcuchy znaków](#variables)
-* [Interakcja z użytkownikiem - wstęp do funkcji] (#functions)
+* [Interakcja z użytkownikiem - wstęp do funkcji](#functions)
 * [Obliczenia matematyczne - funkcje zwracające wartość] (#functions-cd)
 * [Instrukcje warunkowe](#if-statements)
 * [Pętle](#for-while)
