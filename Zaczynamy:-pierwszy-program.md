@@ -8,4 +8,24 @@ Interpreter wraz ze środowiskiem można pobrać z oficjalnej strony https://www
 
 Aby pobrać interpreter przechodzimy w zakładkę "Downloads" i wybieramy "Download Python 3.x" (obecnie najbardziej aktualną wersją jest wersja 3.8.0).
 ![](https://github.com/majsylw/Introduction-to-programming-in-python/blob/master/screens/screenshot.png)
+Jeśli szukasz innych wersji, wystarczy zjechać w dół strony i wybrać odpowiednią.
+![](https://github.com/majsylw/Introduction-to-programming-in-python/blob/master/screens/releases.png)
+
+Następnie przechodzimy przez proces instalacji.
+
+## Uruchomienie powłoki Pythona (python shell)
+Korzystając ze zintegrowanego środowiska programistycznego IDLE możemy pracować w trybie interaktywnym oraz skryptowym.
+Działając w trybie interaktywnym mamy do czynienia z powłoką Pythona (python shell).
+![](https://github.com/majsylw/Introduction-to-programming-in-python/blob/master/screens/shell.png)
+Tryb interaktywny jest użyteczny podczas testowania kodu, ale wpisywane polecenia nie będą zapisane jako program. Aby zapisać nasz kod musimy utworzyć skrypt, czyli plik z rozszerzeniem *.py. W tym celu z menu głównego wybieramy "File", a następnie "New file" (lub kilkamy kombinację Ctrl+N).
+
+Wpiszmy następujący kod w nowo utworzony plik:
+```python
+def main():
+    print("Witaj świecie!")
+main()
+```
+i zapiszmy go (albo wybierając kolejno File -> Save lub kombinację klawiszową Ctrl+S) jako '''witaj_swiecie.py'''.
+![](https://github.com/majsylw/Introduction-to-programming-in-python/blob/master/screens/script.png)
+
 
