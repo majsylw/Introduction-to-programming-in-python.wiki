@@ -1,0 +1,5 @@
+## Zmienne
+
+## Typy danych
+
+## Rzutowanie
