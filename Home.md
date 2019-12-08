@@ -1,8 +1,8 @@
 # Wstęp do programowania w Python
 
 ## Spis treści
-* [Zaczynamy - pierwszy program](#getting-started)
-* [Typy danych - zmienne i łańcuchy znaków](#variables)
+* [Zaczynamy: pierwszy program](#getting-started)
+* [Zmienne, typy danych, rzutowanie](#variables)
 * [Komentarze, funkcja print() oraz input()](#print)
 * [Operatory matematyczne, porównania i logiczne](#operators)
 * [Funkcje](#functions)
