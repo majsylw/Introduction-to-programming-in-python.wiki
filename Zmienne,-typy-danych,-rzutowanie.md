@@ -21,7 +21,7 @@ Dodatkowo warto pamiętać o kilku pythonowych zasadach:
 - nie możemy w nazwie zmiennej używać białych znaków, zamiast tego przyjeło się korzystać z _ lub tak zwanej czcionki kamelowej czyli stosowania dużych liter np. ```wiek_studenta``` lub ```WiekStudenta``` - warto trzymać się jednej konwencji
 
 ## Typy danych
-Każda zmienna, albo, mówiąc ogólniej, każda wartość w programie, ma swój typ. Możemy wyzczególnić liczby całkowite, zmiennoprzecinkowe, zespolone, napisy, czy też wartości logiczne. Jednak, jak już zostało wspomniane na początku tej lekcji, w języku Python występuje typowanie dynamiczne. Oznacza to, że konkretny identyfikator, konkretna zmienna, np. a, może raz przechowywać napis ```Ala`` a za chwilię liczbę całkowitą 4. Do sprawdzania typu danych służy funkcja ```type()```.
+Każda zmienna, albo, mówiąc ogólniej, każda wartość w programie, ma swój typ. Możemy wyzczególnić liczby całkowite, zmiennoprzecinkowe, zespolone, napisy, czy też wartości logiczne. Jednak, jak już zostało wspomniane na początku tej lekcji, w języku Python występuje typowanie dynamiczne. Oznacza to, że konkretny identyfikator, konkretna zmienna, np. a, może raz przechowywać napis ```Ala``` a za chwilię liczbę całkowitą 4. Do sprawdzania typu danych służy funkcja ```type()```.
 
 I tak najważniejszymi typami w języku Python są:
 ```
