@@ -1,0 +1,3 @@
+## Funkcja input
+
+## Funkcje ogółem
