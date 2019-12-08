@@ -36,3 +36,5 @@ main()
 Oczywiście możemy w ramach jednego kodu źródłowego dowolnie używać na przemian obu typów komentarzy.
 
 # Funkcja print
+-> formatowanie
+-> sep, end itd argumenty
