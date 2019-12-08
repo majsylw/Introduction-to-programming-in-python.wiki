@@ -33,7 +33,7 @@ Za chwilę omówimy składowe powyższego skryptu, ale na początek sprawdźmy j
 
 Skoro nasza ciekawość została zaspokojona i wiemy już, że nasz program działa. Czas zrozumieć poszczególne składowe kodu. Nasz program to skrypt napisany w języku Python. Tutaj musimy zwrócić szczególną uwagę na dwie rzeczy:
 - po pierwsze napisany przez nas kod jest interpretowany przy każdym uruchomieniu, co oznacza tyle, że aby uruchomić program na urządzeniu potrzebujemy aby było ono wyposażone w interpreter dla języka python (możemy sobie wyobrazić go jako taki program tłumaczący linijka po linijce kod na język bardziej zrozumiały dla komputera),
-- po drugie, nasz skrypt wykonuje się cały od góry do dołu - aby uniknąć bałaganu tworzymy funkcję main() (korzystając z instrukcji ```python def main()```, którą w ostatniej linijce programu wywołujemy (mówimy, że jej treść ma zostać wykonana) poprzez polecenie ```python main()```.
+- po drugie, nasz skrypt wykonuje się cały od góry do dołu - aby uniknąć bałaganu tworzymy funkcję main() (korzystając z instrukcji ```def main()```, którą w ostatniej linijce programu wywołujemy (mówimy, że jej treść ma zostać wykonana) poprzez polecenie ```main()```.
 
 Utworzenie funkcji main() jest naszym własnym wyborem, konwencją, której będziemy się trzymać podczas tych zajęć. Więcej o funkcjach dowiemy się na przyszłych zajęciach. Teraz jeszcze skoncentrujemy się na wnętrzu funkcji main, czyli na linijce ```print("Witaj swiecie!")```. print() to funkcja wypisująca podany komunikat (w naszym przypadku “Witaj swiecie!”) na tzw. standardowe wyjście. Zazwyczaj oznacza to po prostu konsolę, w której kazaliśmy wykonać nasz program - w naszym przypadku jest to powłoka IDLE.
 
