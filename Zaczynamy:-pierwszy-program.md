@@ -25,17 +25,17 @@ def main():
     print("Witaj swiecie!")
 main()
 ```
-i zapiszmy go (albo wybierając kolejno File -> Save lub kombinację klawiszową Ctrl+S) jako '''witaj_swiecie.py'''.
+i zapiszmy go (albo wybierając kolejno File -> Save lub kombinację klawiszową Ctrl+S) jako ```witaj_swiecie.py```.
 ![](https://github.com/majsylw/Introduction-to-programming-in-python/blob/master/screens/script.png)
 
-Za chwilę omówimy składowe powyższego skryptu, ale na początek sprawdźmy jaki jest efekt jego działania. W tym celu naciśij klawisz F5 lub wybierz z menu Run -> Run Module. W interpreterze powinien pojawić się napis '''"Witaj swiecie!"'''.
+Za chwilę omówimy składowe powyższego skryptu, ale na początek sprawdźmy jaki jest efekt jego działania. W tym celu naciśij klawisz F5 lub wybierz z menu Run -> Run Module. W interpreterze powinien pojawić się napis ```"Witaj swiecie!"```.
 ![](https://github.com/majsylw/Introduction-to-programming-in-python/blob/master/screens/witaj.png)
 
 Skoro nasza ciekawość została zaspokojona i wiemy już, że nasz program działa. Czas zrozumieć poszczególne składowe kodu. Nasz program to skrypt napisany w języku Python. Tutaj musimy zwrócić szczególną uwagę na dwie rzeczy:
 - po pierwsze napisany przez nas kod jest interpretowany przy każdym uruchomieniu, co oznacza tyle, że aby uruchomić program na urządzeniu potrzebujemy aby było ono wyposażone w interpreter dla języka python (możemy sobie wyobrazić go jako taki program tłumaczący linijka po linijce kod na język bardziej zrozumiały dla komputera),
-- po drugie, nasz skrypt wykonuje się cały od góry do dołu - aby uniknąć bałaganu tworzymy funkcję main() (korzystając z instrukcji '''python def main()''', którą w ostatniej linijce programu wywołujemy (mówimy, że jej treść ma zostać wykonana) poprzez polecenie '''python main()'''.
+- po drugie, nasz skrypt wykonuje się cały od góry do dołu - aby uniknąć bałaganu tworzymy funkcję main() (korzystając z instrukcji ```python def main()```, którą w ostatniej linijce programu wywołujemy (mówimy, że jej treść ma zostać wykonana) poprzez polecenie ```python main()```.
 
-Utworzenie funkcji main() jest naszym własnym wyborem, konwencją, której będziemy się trzymać podczas tych zajęć. Więcej o funkcjach dowiemy się na przyszłych zajęciach. Teraz jeszcze skoncentrujemy się na wnętrzu funkcji main, czyli na linijce '''print("Witaj swiecie!")'''. print() to funkcja wypisująca podany komunikat (w naszym przypadku “Witaj swiecie!”) na tzw. standardowe wyjście. Zazwyczaj oznacza to po prostu konsolę, w której kazaliśmy wykonać nasz program - w naszym przypadku jest to powłoka IDLE.
+Utworzenie funkcji main() jest naszym własnym wyborem, konwencją, której będziemy się trzymać podczas tych zajęć. Więcej o funkcjach dowiemy się na przyszłych zajęciach. Teraz jeszcze skoncentrujemy się na wnętrzu funkcji main, czyli na linijce ```print("Witaj swiecie!")```. print() to funkcja wypisująca podany komunikat (w naszym przypadku “Witaj swiecie!”) na tzw. standardowe wyjście. Zazwyczaj oznacza to po prostu konsolę, w której kazaliśmy wykonać nasz program - w naszym przypadku jest to powłoka IDLE.
 
 Na koniec zwróćmy jeszcze uwagę na jeszcze jeden ważny szczegół: tzw. wcięcia. Liczba spacji poprzedzająca kod we wnętrzu funkcji, np. main musi być taka sama. Co więcej, liczba wcięć, czyli spacji, ew. znaków tabulacji, powinna być taka sama w całym programie. My będziemy korzystać z 4-spacjowego wcięcia lub pojedynczej tabulacji. Kod wcina się w każdej konstrukcji językowej: funkcji, instrukcji warunkowej, pętli itp. Wcięcia “kumulują się” wraz z zagnieżdżaniem takich konstrukcji. Oznacza to, że w instrukcji warunkowej w funkcji napiszemy kod poprzedzony 8 spacjami. Jeśli masz doświadczenia z innymi językami programowania, to zapewne w nich funkcję wydzielania fragmentu kodu pełniły klamerki. To znak rozpocznawczy języka Python: nie ma klamerek, jest za to wymuszenie spójnej liczby wcięć, co ma zapewnić większą czytelność kodu.
 
