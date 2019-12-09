@@ -34,7 +34,7 @@ main()
 ```
 Zwróć uwagę, że zmienna ```imie``` wykorzystywana jest tylko wewnątrz ciała funkcji ```powitanie_goscia()```, czyli tam gdzie została utworzona (przekazana jako argument). Natomiast w funkcji ```main()``` korzystany już z zadeklarowanej zmiennej ```nazwa``` oraz napisu ```Czytelnik```.
 
-# Argumenty nazwane
+## Argumenty nazwane
 
 Napiszmy teraz trochę bardziej rozbudowaną funkcję - przyjmującą więcej niż jeden argument.
 ```python
@@ -52,7 +52,7 @@ main()
 ```
 Wprowadzoną nowością w powyższym kodzie jest zastosowanie zmiennych nazwanych w wywołaniu funkcji ```wypowiedz()```. Otóż korzystając z nazw argumentów podanych w trakcie definiowania naszej własnej funkcji możemy wewnatrz jej wywołania (w innym miejscu kodu) przypisać im konkretne wartości - co między innymi pozwala na zamianę ich kolejności. Udało nam się ten trik stosować już wcześniej przy wywoływaniu funkcji print. Korzystaliśmy z argumentów nwzwanych ```sep``` oraz ```end```. Więcej na temat argumentów nazwanych funkcji ```print()``` możesz przeczytać w [dokumentacji pythona [ENG]](https://docs.python.org/3.7/library/functions.html#print).
 
-# Instrukcja return
+## Instrukcja ```return```
 Pozostał nam jeszcze przypadek funkcji, które zwracają wartość. Jest to dokonywane w ciele funkcji za pomoca instrukcji ```return```. Ponownie popatrzmy na konkretny przykład:
 ```python
 # Funkcja tworzy napis
@@ -93,10 +93,3 @@ def main():
 main() # 
 ```
 Funkcje ```suma()``` oraz ```roznica()``` przyjmuja dwa argumenty liczbowe oraz zwracaja wynik odpowiedniego dzialania korzystajac z instrukcji ```return```. Zwróć uwagę na to, co zostało napisane wewnatrz funkcji ```main()``` - z wynikiem zwracanym przez którąkolwiek z zastosowanych powyżej funkcji musimy dalej coś zrobić. Możemy go bezpośrednio wyświetlić na ekran jak w przypadku linijki kodu ```print(zwroc_tekst(nazwa))``` lub przechować w nowej zmiennej ```suma_liczb = suma(a,b)``` i następnie wyświetlić lub wykorzystać do dalszych obliczeń!
-
-
-
-
-
-
-
