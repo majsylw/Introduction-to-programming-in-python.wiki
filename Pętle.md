@@ -2,4 +2,18 @@ Programowanie w dużej mierze opiera się na uogólnianiu rozwiązań problemów
 
 ## Pętla ```while```
 
+```python
+while warunek:
+    instrukcja
+
+```
+
+
 ## Pętla ```for```
+
+
+```python
+def i in ['Ania', 'Ola', 'Kasia']:
+    instrukcja
+
+```
