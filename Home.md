@@ -1,11 +1,11 @@
 # Wstęp do programowania w Pythonie
 
 ## Spis treści
-* [Zaczynamy: pierwszy program](#getting-started)
-* [Zmienne, typy danych, rzutowanie](#variables)
-* [Komentarze, funkcja print() oraz input()](#print)
+* [Zaczynamy: pierwszy program](https://github.com/majsylw/Introduction-to-programming-in-python/wiki/1.-Zaczynamy:-pierwszy-program)
+* [Zmienne, typy danych, rzutowanie](https://github.com/majsylw/Introduction-to-programming-in-python/wiki/2.-Zmienne,-typy-danych,-rzutowanie)
+* [Komentarze, funkcja print() oraz input()](https://github.com/majsylw/Introduction-to-programming-in-python/wiki/1.-Zaczynamy:-pierwszy-program)
 * [Operatory matematyczne, porównania i logiczne](#operators)
-* [Funkcje](#functions)
-* [Instrukcje warunkowe](#if-statements)
-* [Pętle](#for-while)
+* [Funkcje](https://github.com/majsylw/Introduction-to-programming-in-python/wiki/5.-Funkcje)
+* [Instrukcje warunkowe](https://github.com/majsylw/Introduction-to-programming-in-python/wiki/6.-Instrukcje-warunkowe)
+* [Pętle](https://github.com/majsylw/Introduction-to-programming-in-python/wiki/7.-Pętle)
 * [Importowanie modułów i bibliotek](#libraries)
