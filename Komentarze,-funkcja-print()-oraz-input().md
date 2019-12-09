@@ -1,7 +1,7 @@
 Skoro pierwsze kroki mamy już za sobą i umiemy uruchomić samodzielnie napisany skrypt, przyszedł czas na poszerzenie wiedzy. Będzie to podstawa, na której będziemy później bazować budując dalsze, bardziej skomplikowane programy.
 
 ## Komentarze
-Jednak zanim poznamy masę konkretnych instrukcji, porozmawiajmy o komentarzach. Komentarz jest wydzielonym fragmentem tekstu, który nie jest interpretowany przez interpreter języka Python. Ma on służyć jedynie człowiekowi, aby kod był czytelniejszy. Zazwyczaj jest to skomentowanie mniej oczywistych partii kodu, pewnego rodzaju notatka informująca czym jest dana zmienna, do czego konkretna partia służy, cz po prostu wyłączamy fragment kodu, którego aktualnie nie chcemy wykonywać.
+Jednak zanim poznamy masę konkretnych instrukcji, porozmawiajmy o komentarzach. Komentarz jest wydzielonym fragmentem tekstu, który nie jest interpretowany przez interpreter języka Python. Ma on służyć jedynie człowiekowi, po to aby kod był czytelniejszy. Zazwyczaj jest to skomentowanie mniej oczywistych partii kodu, pewnego rodzaju notatka informująca czym jest dana zmienna, do czego konkretna partia służy, cz po prostu wyłączamy fragment kodu, którego aktualnie nie chcemy wykonywać.
 
 W języku Python mamy dwa podstawowe rodzaje komentarzy: jedno- oraz wielowierszowe. Te pierwsze zaczynamy znakiem #. Od tego znaku aż do końca wiersza kod nie jest interpretowany. Dodatkowo między znakiem # a komentarzem zwyczajowo zostawiamy odstęp (spację), aby podnieść czytelność programu.
 
@@ -80,20 +80,20 @@ Znakami najczęściej wykorzystywanymi do odczielenia od siebie napisów są tzw
 def main():
     print('To jest napis') #Funkcja print() wyświetli napis
     
-    #Znak sterujący \n powoduje przeniesienie kursora do nowej linii
+    # Znak sterujący \n powoduje przeniesienie kursora do nowej linii
     print('To\njest\nnapis')
 
-    #Znak sterujący \t powoduje przejście do następnego położenia tabulatora
+    # Znak sterujący \t powoduje przejście do następnego położenia tabulatora
     print('To\tjest\tnapis')
-    #Może to być pomocne przy formatowaniu nagłówka tabeli
+    # Może to być pomocne przy formatowaniu nagłówka tabeli
     print('pn\twt\tśr\tcz\tpt')
 
-    #Znaki specjalne \' oraz \" pozwalają uzyskać apostrof i cudzysłów
+    # Znaki specjalne \' oraz \" pozwalają uzyskać apostrof i cudzysłów
     print('Apostrof: \' ')
     print('Cudzysłów: \" ')
 
-    #Skoro znaki sterujące wykorzystują ukośnik
-    #To jak uzyskać ukośnik?
+    # Skoro znaki sterujące wykorzystują ukośnik
+    # To jak uzyskać ukośnik?
     print('Ukośnik: \\')
 main()
 ```
