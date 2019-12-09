@@ -7,6 +7,7 @@ Język Python udostępnia typowe operacje powszechnie znane z lekcji matematyki:
 - mnożenie (```*```)
 - dzielenie (```/```)
 - reszta z dzielenia, czyli dzielenie modulo (```%```)
+- potęgowanie (```**```)
 
 Teraz prosty program ilustrujący wykorzystanie tych operatorów:
 
@@ -30,17 +31,21 @@ def main():
     reszta = x % y
     print("Reszta z dzielenia: ", reszta)
     
+    potega = x ** y
+    print("Potega 7 do 3: ", potega)
+    
 main()
 ## Dodawanie: 10
 ## Różnica: 4
 ## Iloczyn: 21
 ## Iloraz: 2.33
 ## Reszta z dzielenia: 1
+## Potega 7 do 3: 343
 ```
 
 ## Operator przypisania i operatory złożone
-Jak już pewnie, Czytelniku, zdążyłeś zauważyć szczególne miejsce w programowaniu zajmuje operator przypisania ```=```, który znaczy tyle, co to jest, tyle wynosi. Jest to operacja inicjalizowania zmiennej, czyli posługując się terminologią z poprzednich lekcji - wkładania pewnej wartości do pudełeczka nazwanego przez nas w pewien specyficzny sposób.
-Czasami zajdzie potrzeba, aby zmodyfikować wartość stworzonej już zmiennej zmiennej na podstawie dotychczasowej wartości w już w niej przechowywanej. Wyobraźmy sobie, że mamy 3 kulki w koszyczku. Teraz chcemy dodać jeszcze 2 nowe kuleczki do koszyka. Na podstawie dotychczasowej wiedzy moglibyśmy napisać:
+Jak już pewnie, Czytelniku, zdążyłeś zauważyć szczególne miejsce w programowaniu zajmuje operator przypisania ```=```, który znaczy tyle, co: to jest, tyle wynosi. Jest to operacja inicjalizowania zmiennej, czyli posługując się terminologią z poprzednich lekcji - wkładania pewnej wartości do pudełeczka nazwanego przez nas w pewien specyficzny sposób.
+Czasami zajdzie potrzeba, aby zmodyfikować wartość stworzonej już zmiennej na podstawie dotychczasowej wartości już w niej przechowywanej. Wyobraźmy sobie, że mamy 3 kulki w koszyczku. Teraz chcemy dodać jeszcze 2 nowe kuleczki do koszyka. Na podstawie dotychczasowej wiedzy moglibyśmy napisać:
 ```python
 liczba_kulek_w_koszyku = 3
 liczba_kulek_w_koszyku = liczba_kulek_w_koszyku + 2
@@ -48,7 +53,7 @@ print(liczba_kulek_w_koszyku)
 ## 5
 ```
 
-Jednak taki zapis zajmuje sporo miejsca, można go w pewien sposób skrócić:
+Jednak taki zapis zajmuje sporo miejsca i można go w pewien sposób skrócić:
 ```python
 liczba_kulek_w_koszyku = 3
 liczba_kulek_w_koszyku += 2
@@ -80,7 +85,7 @@ Operatory porównania sprawdzają relację pomiędzy dwiema zmiennymi i zwracaj�
 - ```>=``` - większe równe
 - ```!=``` - różne
 - ```==``` - równa się. 
-Tutaj bardzo ważne jest, aby odróżniać operator przypisania (```=```) od operatora porównania równa się (```==```). To bardzo częsty błąd. Operator = nie jest symetryczny, ma na celu przekopiowanie wartości z prawej do lewej, podczas gdy operator ```==``` jest operatorem zwracającym wartość logiczną, jest on operatorem symetryczym, a pisząc to mam na myśli tyle, że tutaj nie ma znaczenia zamienienie kolejnością argumentów. Poniżej prosty kod, który ilustruje działanie poszczególnych operatorów:
+Tutaj bardzo ważne jest, aby odróżniać operator przypisania (```=```) od operatora porównania równa się (```==```). To bardzo częsty błąd. Operator ```=``` nie jest symetryczny, ma na celu przekopiowanie wartości z prawej do lewej, podczas gdy operator ```==``` jest operatorem zwracającym wartość logiczną, jest on operatorem symetryczym, a pisząc to mam na myśli tyle, że tutaj nie ma znaczenia zamienienie kolejnością argumentów. Poniżej prosty kod, który ilustruje działanie poszczególnych operatorów:
 
 ```python
 def main():
