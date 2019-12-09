@@ -1,4 +1,4 @@
-# Wstęp do programowania w Python
+# Wstęp do programowania w Pythonie
 
 ## Spis treści
 * [Zaczynamy: pierwszy program](#getting-started)
