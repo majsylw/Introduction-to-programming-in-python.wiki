@@ -13,3 +13,9 @@
 [Laboratorium 9](https://github.com/majsylw/Introduction-to-programming-in-python/tree/master/Laboratory%209)<br>
 [Laboratorium 10](https://github.com/majsylw/Introduction-to-programming-in-python/tree/master/Laboratory%2010)<br>
 [Laboratorium 11](https://github.com/majsylw/Introduction-to-programming-in-python/tree/master/Laboratory%2011)<br>
+### Moduły wbudowane
+[Laboratorium 12](https://github.com/majsylw/Introduction-to-programming-in-python/tree/master/Laboratory%2012)<br>
+### Zadania ogólne
+[Laboratorium 13](https://github.com/majsylw/Introduction-to-programming-in-python/tree/master/Laboratory%2013)<br>
+[Laboratorium 14](https://github.com/majsylw/Introduction-to-programming-in-python/tree/master/Laboratory%2014)<br>
+[Laboratorium 15](https://github.com/majsylw/Introduction-to-programming-in-python/tree/master/Laboratory%2015)<br>
