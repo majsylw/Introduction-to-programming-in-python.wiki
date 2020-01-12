@@ -1,5 +1,7 @@
 ## Przykłady zadań wraz z rozwiązaniami
 
+### Mój pierwszy program
+[Laboratorium 1](https://github.com/majsylw/Introduction-to-programming-in-python/tree/master/Laboratory%201)<br>
 ### Typy danych, operatory i definiowanie prostych funkcji
 [Laboratorium 2](https://github.com/majsylw/Introduction-to-programming-in-python/tree/master/Laboratory%202)<br>
 [Laboratorium 3](https://github.com/majsylw/Introduction-to-programming-in-python/tree/master/Laboratory%203)<br>
